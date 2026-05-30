@@ -1,0 +1,28 @@
+"use client";
+
+import Link from 'next/link';
+
+export const dynamic = 'force-dynamic';
+
+export default function NotFound() {
+  return (
+    <div id="not-found-container" className="min-h-screen flex flex-col items-center justify-center p-6 bg-slate-50 text-slate-800">
+      <div id="not-found-card" className="max-w-md w-full text-center space-y-6 bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+        <h1 id="not-found-title" className="text-6xl font-extrabold font-sans tracking-tight text-slate-900">404</h1>
+        <h2 id="not-found-subtitle" className="text-xl font-semibold text-slate-700">Page Non Trouvée</h2>
+        <p id="not-found-desc" className="text-slate-500 text-sm">
+          {"Le chemin que vous tentez d'atteindre n'existe pas ou a été déplacé dans le terminal de backtesting."}
+        </p>
+        <div id="not-found-action" className="pt-2">
+          <Link
+            id="not-found-home-link"
+            href="/"
+            className="inline-flex items-center justify-center p-3 px-6 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 rounded-xl transition-colors duration-200 shadow-md shadow-indigo-100"
+          >
+            {"Retour à l'accueil"}
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}

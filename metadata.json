@@ -1,0 +1,6 @@
+{
+  "name": "Forex Backtesting Breakout",
+  "description": "Outil d'analyse historique de trading de breakout Forex sur la cassure de la bougie de Londres (8h-9h).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
